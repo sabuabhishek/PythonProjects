@@ -1,0 +1,5 @@
+list=input("Enter colour names separated by commas:")
+color_list=list.split(',')
+print("Full list:",color_list)
+print("First element:",color_list[0])
+print("Last element:",color_list[-1])
